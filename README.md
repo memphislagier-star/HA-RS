@@ -14,7 +14,7 @@ Lien direct (à ouvrir dans Safari sur l'appareil) : `flarestore://addRepo=https
 L'`.ipa` publiée n'est **pas signée** : le store la signe avec ton compte Apple.
 
 ## Premier lancement
-- L'app cherche le serveur sur `RaspB.local`, `192.168.1.22`, puis via Tailscale (`100.78.162.30`, `raspb`).
+- L'app cherche le serveur sur le réseau local, puis via Tailscale.
 - Saisis ton jeton d'accès ha-rs une seule fois ; la session est mémorisée dans le Trousseau.
 - Hors du domicile : active Tailscale sur l'appareil.
 
