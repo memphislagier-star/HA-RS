@@ -1,0 +1,40 @@
+{
+  "name": "ha-rs",
+  "identifier": "fr.harsapp.source",
+  "subtitle": "Interface domotique ha-rs",
+  "description": "Application iPhone et iPad pour piloter ta maison avec ha-rs (serveur domotique sur Raspberry Pi).",
+  "iconURL": "https://raw.githubusercontent.com/memphislagier-star/HA-RS/main/icon.png",
+  "website": "https://github.com/memphislagier-star/HA-RS",
+  "sourceURL": "https://raw.githubusercontent.com/memphislagier-star/HA-RS/main/source.json",
+  "apps": [
+    {
+      "name": "ha-rs",
+      "bundleIdentifier": "fr.harsapp.hars",
+      "developerName": "ha-rs",
+      "subtitle": "Domotique locale",
+      "localizedDescription": "Interface plein écran de ha-rs : lumières, clim, serrure, aspirateur, médias et sécurité. Se connecte à ton serveur ha-rs (réseau local ou Tailscale).",
+      "iconURL": "https://raw.githubusercontent.com/memphislagier-star/HA-RS/main/icon.png",
+      "tintColor": "1f3a5f",
+      "category": "utilities",
+      "version": "1.0",
+      "versionDate": "2026-12-07",
+      "versionDescription": "Première version : barre d'état masquée sur iPad, accès à distance par Tailscale, session mémorisée.",
+      "downloadURL": "https://github.com/memphislagier-star/HA-RS/releases/download/v1.0/ha-rs.ipa",
+      "size": 1751132,
+      "minOSVersion": "17.0",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-07",
+          "localizedDescription": "Première version : barre d'état masquée sur iPad, accès à distance par Tailscale, session mémorisée.",
+          "downloadURL": "https://github.com/memphislagier-star/HA-RS/releases/download/v1.0/ha-rs.ipa",
+          "size": 1751132,
+          "sha256": "40f586f0110a1fa93904280bf1094bfe36dcfcbe4b67138630cd273bf196a111",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
